@@ -1,0 +1,11 @@
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.AssemblyInfoInputs.cache
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.AssemblyInfo.cs
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.csproj.CoreCompileInputs.cache
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/bin/Debug/net10.0/Basic_C#_Programs.deps.json
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/bin/Debug/net10.0/Basic_C#_Programs.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/bin/Debug/net10.0/Basic_C#_Programs.pdb
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/refint/Basic_C#_Programs.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/Basic_C#_Programs.pdb
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/obj/Debug/net10.0/ref/Basic_C#_Programs.dll

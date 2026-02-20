@@ -1,0 +1,14 @@
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/bin/Debug/net10.0/EscapeSequenceDemo
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/bin/Debug/net10.0/EscapeSequenceDemo.deps.json
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/bin/Debug/net10.0/EscapeSequenceDemo.runtimeconfig.json
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/bin/Debug/net10.0/EscapeSequenceDemo.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/bin/Debug/net10.0/EscapeSequenceDemo.pdb
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.AssemblyInfoInputs.cache
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.AssemblyInfo.cs
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.csproj.CoreCompileInputs.cache
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/refint/EscapeSequenceDemo.dll
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.pdb
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/EscapeSequenceDemo.genruntimeconfig.cache
+/Users/lakshayyadav/Downloads/Basic_C#_Programs/EscapeSequenceDemo/obj/Debug/net10.0/ref/EscapeSequenceDemo.dll
